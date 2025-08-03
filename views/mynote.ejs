@@ -1,0 +1,33 @@
+<% layout("layouts/boilerplate.ejs") %>
+
+<div class="allnote-heading mt-3">
+  <h1 class="text-tertiary  text-center rounded">
+   Your Notes
+  </h1>
+</div>
+<div class="container-fluid mt-5">
+  <div class="row">
+    <% for(const note of data){%>
+
+    <div class="col col-md-3 col-lg-4 mb-3 col-sm-1">
+      <div class="card note-card" style="width: 100%">
+        <div class="card-body">
+          <h5 class="card-title"><%= note.title %></h5>
+          <h6 class="card-subtitle mb-2 text-body-secondary">
+            <%= note.heading %>
+          </h6>
+          <p class="card-text"><%= note.content %></p>
+        </div>
+        <div class="note-edit-delete-btn">
+          <a href="/note/edit/<%= note._id  %>" class="card-link mb-1 btn btn-warning">edit </a>
+          <a
+            href="/note/delete/<%= note._id  %>"
+            class="card-link mb-1 btn btn-danger"
+            >delete</i></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <% }%>
+  </div>
+</div>

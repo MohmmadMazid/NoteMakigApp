@@ -1,0 +1,41 @@
+<% layout("layouts/boilerplate.ejs") %>
+<div class="card formcard mt-5 p-2 mb-4">
+  <h1 class="text-center">Write your Note</h1>
+  <h1><%= user.userid %></h1>
+  <div class="card-body">
+    <div class="noteform mt-5">
+      <form action="/new/note/<%= user.userid  %>" method="post">
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Heading</label>
+          <input
+            type="text"
+            class="form-control"
+            id="exampleInputEmail1"
+            name="note[heading]"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Title</label>
+          <input
+            type="text"
+            class="form-control"
+            id="exampleInputPassword1"
+            name="note[title]"
+          />
+        </div>
+        <label for="makenote"> write your note </label>
+        <textarea
+          name="note[content]"
+          id="makenote"
+          class="form-control"
+          id="exampleFormControlTextarea1"
+          rows="3"
+        ></textarea>
+        <br />
+        <br />
+
+        <button class="btn btn-danger" type="submit">submit</button>
+      </form>
+    </div>
+  </div>
+</div>

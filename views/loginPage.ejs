@@ -1,0 +1,26 @@
+<% layout("layouts/boilerplate.ejs") %>
+<div class="container">
+  <div class="loginPage">
+    <form action="/user/login" method="post">
+      <br />
+      <label for="username" class="form-label">Enter username</label>
+      <input
+        type="text"
+        name="login[username]"
+        id="username"
+        placeholder="enter username"
+        class="form-control"
+      />
+      <br />
+      <label for="password" class="form-label">Enter Password</label>
+      <input
+        type="password"
+        name="login[password]"
+        id="password"
+        class="form-control"
+      />
+      <br />
+      <button type="submit" class="btn btn-danger">login</button>
+    </form>
+  </div>
+</div>

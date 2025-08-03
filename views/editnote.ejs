@@ -1,0 +1,79 @@
+<!-- <div class="notesform">
+  <div class="noteform mt-5 border center">
+    <form action="/note/edit/<%= data._id  %>?_method=put" method="post">
+      <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input
+          type="text"
+          class="form-control"
+          id="exampleInputEmail1"
+          name="note[heading]"
+          value="<%= data.heading  %>"
+        />
+      </div>
+      <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Title</label>
+        <input
+          type="text"
+          class="form-control"
+          id="exampleInputPassword1"
+          name="note[title]"
+          value="<%= data.title  %>"
+        />
+      </div>
+      <label for="makenote"> write your note </label><br />
+      <textarea name="note[content]" id="makenote" value="" cols="60" rows="5">
+<%= data.content %></textarea
+      >
+      <br />
+      <br />
+
+      <button class="btn btn-danger" type="submit">submit</button>
+    </form>
+  </div>
+</div> -->
+
+<% layout("layouts/boilerplate.ejs") %>
+<div class="card editformcard mt-5 p-2 mb-4">
+  <h1 class="text-center">Update your Note</h1>
+  <div class="card-body">
+    <div class="noteform mt-5">
+      <form action="/note/edit/<%= data._id  %>?_method=put" method="post">
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Heading</label>
+          <input
+            type="text"
+            class="form-control"
+            id="exampleInputEmail1"
+            name="note[heading]"
+            value="<%= data.heading  %>"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Title</label>
+          <input
+            type="text"
+            class="form-control"
+            id="exampleInputPassword1"
+            name="note[title]"
+            value="<%= data.title  %>"
+          />
+        </div>
+        <label for="makenote"> edit your note </label>
+        <textarea
+          name="note[content]"
+          id="makenote"
+          class="form-control"
+          id="exampleFormControlTextarea1"
+          rows="3"
+        >
+<%= data.content %></textarea
+        >
+        <br />
+        <br />
+
+        <button class="btn btn-danger" type="submit">submit</button>
+      </form>
+    </div>
+  </div>
+</div>

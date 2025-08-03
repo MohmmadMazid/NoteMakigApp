@@ -1,0 +1,49 @@
+<div class="leftheader sticky-top-custom">
+  <ul
+    class="nav nav-underline d-flex justify-content-between w-100 align-items-center px-3"
+  >
+    <!-- Left side nav items -->
+    <div class="d-flex p-2">
+      <li class="nav-item">
+        <a class="nav-link logo text-black" href="#">NOTEBOOK</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/home">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/notes/makeNote">MakeNote</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/notes">AllNotes</a>
+      </li>
+      <% if(user){%>
+      <li class="nav-item">
+        <a
+          class="nav-link headerlink"
+          href="/note/user/allnotes/<%= user.userid  %>/"
+          >Notes</a
+        >
+      </li>
+      <% } %>
+    </div>
+
+    <!-- Right side nav items -->
+    <div class="d-flex">
+      <% if(!user){%>
+
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/user/signup">SignUp</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/user/login">login</a>
+      </li>
+      <% } else{ %>
+
+      <li class="nav-item">
+        <a class="nav-link headerlink" href="/user/logout">Logout</a>
+      </li>
+      <% } %>
+    </div>
+  </ul>
+</div>

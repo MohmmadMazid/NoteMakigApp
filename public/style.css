@@ -1,0 +1,176 @@
+*{
+    margin:0px;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif   ;
+}
+.nav-underline{
+/* background: linear-gradient(#06f3cc, #00676e);    height: 65; */
+/* background: linear-gradient(#090f30, #0a5d63);  
+ */
+ background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   
+}
+.nav-underline a{
+   
+    color: rgb(0, 0, 0);
+    font-weight: 400;
+    font-size: xx-large;
+
+ 
+}
+.nav-underline li{
+    
+    margin-left: 1rem;
+   
+}
+.nav-underline .logo {
+     font-size: 2rem;
+     /* font-weight: bold; */
+     /* background: linear-gradient(90deg, #771901, #863d05, #691e07, #5c0631); */
+     /* background-color: #090f30; */
+     /* -webkit-background-clip: text; */
+     /* -webkit-text-fill-color:transparent; */
+     color: rgb(0, 0, 0) !important;
+     /* font-weight: bolder!important; */
+
+ }
+.headerlink{
+    font-size: x-large !important;
+}
+.formcard,.editformcard{
+    border: none;
+    background-color: #2A4759 !important;
+    color: white !important;
+}
+.note-card{
+    height: 300px !important;
+    width:300px;
+    background-color:#fffdfd !important;
+    border: none !important;
+    overflow-y: auto;
+}
+.note-card a {
+    margin-bottom: 0px !important;
+}
+.note-edit-delete-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly !important;
+    position: relative;
+    bottom: 0;
+    margin-bottom: 10px !;
+}
+/* .note-edit-delete-btn a{
+    text-decoration: none;
+    border: 1px solid black;
+    padding:0px 5px;
+    border-radius: 5px;
+    color: rgb(255, 245, 245);
+    background-color: rgb(90, 76, 13) ;
+    margin-bottom: 10px !important;
+   
+} */
+
+.allnote-heading h1{
+    /* background:linear-gradient(#5c0631,#f30b3e,#021402,#5c0606);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text; */
+    /* background-color: white; */
+    color: rgb(255, 255, 255);
+    font-size: xx-large;
+    text-decoration: underline;
+
+}
+.loginPage{
+    background-color: #2A4759;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    padding: 3rem;
+        color: white;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;*/
+    /* width :500px;  */
+}
+.home-container .inner{
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: wrap;
+
+}
+.home-container .quotes{
+    /* width: 100%; */
+    margin: 10px;
+}
+.home-container .quotes p{
+    height: 400px;
+    width: 500px;
+}
+.home-container .inner #one{
+    align-self: flex-end;
+}
+.home-container .inner #two{
+    align-self: flex-start;
+}
+.home-container .inner #three{
+    align-self: flex-start;
+}
+.home-container .inner #four{
+    align-self: flex-end;
+}
+.home-container .inner #five{
+    align-self: flex-end;
+}
+.home-container .inner #fix{
+    align-self: flex-start;
+}
+.home-container .inner #seven{
+    align-self: flex-start;
+}
+.home-container .inner #eight{
+    align-self: flex-end;
+}
+.home-container .inner #nine{
+    align-self: flex-end;
+}
+.home-container .inner #ten{
+    align-self: flex-start;
+}
+
+
+.home-container .card {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background-color: yellowgreen !important;
+    width: 100%;
+    color: #2A4759;
+    transition: all ease-in 0.5s;
+}
+
+.home-container .card:hover {
+    background-color: rgb(156, 113, 4)  !important;
+    color: greenyellow;
+    transform: scaleY(2);
+}
+.loginPage input{
+    width: 70%;
+    margin-left: 5rem;
+}
+
+.sticky-top-custom {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    /* above most content */
+    background-color: white;
+    /* or your header color */
+}
+
+.nav-link {
+    font-weight: 500;
+}
